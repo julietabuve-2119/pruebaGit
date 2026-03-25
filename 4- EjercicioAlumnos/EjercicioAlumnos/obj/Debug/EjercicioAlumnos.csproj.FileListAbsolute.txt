@@ -1,0 +1,16 @@
+C:\Users\julie\OneDrive\Desktop\PROG. 2\EjercicioAlumnos\EjercicioAlumnos\bin\Debug\EjercicioAlumnos.exe.config
+C:\Users\julie\OneDrive\Desktop\PROG. 2\EjercicioAlumnos\EjercicioAlumnos\bin\Debug\EjercicioAlumnos.exe
+C:\Users\julie\OneDrive\Desktop\PROG. 2\EjercicioAlumnos\EjercicioAlumnos\bin\Debug\EjercicioAlumnos.pdb
+C:\Users\julie\OneDrive\Desktop\PROG. 2\EjercicioAlumnos\EjercicioAlumnos\obj\Debug\EjercicioAlumnos.csproj.AssemblyReference.cache
+C:\Users\julie\OneDrive\Desktop\PROG. 2\EjercicioAlumnos\EjercicioAlumnos\obj\Debug\EjercicioAlumnos.csproj.CoreCompileInputs.cache
+C:\Users\julie\OneDrive\Desktop\PROG. 2\EjercicioAlumnos\EjercicioAlumnos\obj\Debug\EjercicioAlumnos.exe
+C:\Users\julie\OneDrive\Desktop\PROG. 2\EjercicioAlumnos\EjercicioAlumnos\obj\Debug\EjercicioAlumnos.pdb
+C:\Users\julie\OneDrive\Desktop\PROG. 2\EjercicioAlumnos\EjercicioAlumnos\obj\Debug\EjercicioAlumnos.exe.config
+C:\Users\julie\OneDrive\Desktop\PROG. 2\4- EjercicioAlumnos\EjercicioAlumnos\bin\Debug\EjercicioAlumnos.exe.config
+C:\Users\julie\OneDrive\Desktop\PROG. 2\4- EjercicioAlumnos\EjercicioAlumnos\bin\Debug\EjercicioAlumnos.exe
+C:\Users\julie\OneDrive\Desktop\PROG. 2\4- EjercicioAlumnos\EjercicioAlumnos\bin\Debug\EjercicioAlumnos.pdb
+C:\Users\julie\OneDrive\Desktop\PROG. 2\4- EjercicioAlumnos\EjercicioAlumnos\obj\Debug\EjercicioAlumnos.csproj.AssemblyReference.cache
+C:\Users\julie\OneDrive\Desktop\PROG. 2\4- EjercicioAlumnos\EjercicioAlumnos\obj\Debug\EjercicioAlumnos.exe.config
+C:\Users\julie\OneDrive\Desktop\PROG. 2\4- EjercicioAlumnos\EjercicioAlumnos\obj\Debug\EjercicioAlumnos.csproj.CoreCompileInputs.cache
+C:\Users\julie\OneDrive\Desktop\PROG. 2\4- EjercicioAlumnos\EjercicioAlumnos\obj\Debug\EjercicioAlumnos.exe
+C:\Users\julie\OneDrive\Desktop\PROG. 2\4- EjercicioAlumnos\EjercicioAlumnos\obj\Debug\EjercicioAlumnos.pdb
