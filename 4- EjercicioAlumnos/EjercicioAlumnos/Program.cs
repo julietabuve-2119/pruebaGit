@@ -200,7 +200,7 @@ namespace EjercicioAlumnos
                 
             }
         }
-        string hola = "cambio git";
+        string nuevo1 = "nuevo1";
     }
     }
 
