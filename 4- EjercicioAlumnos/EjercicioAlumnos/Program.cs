@@ -201,6 +201,7 @@ namespace EjercicioAlumnos
             }
         }
         string nuevo1 = "nuevo1";
+        string nuevo2 = "nuevo2";
     }
     }
 
